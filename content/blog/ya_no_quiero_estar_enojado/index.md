@@ -1,6 +1,7 @@
 +++
 title = "Ya no quiero estar enojado"
 date = 2021-04-08 
+draft = true
 +++
 
 Tengo 24 años y desde que tengo memoria siempre he estado enojado. El por qué no es importante, pues

@@ -11,6 +11,6 @@ computadoras y otras cosas.
 
 Ingeniero en computación (UAEMex 23). 
 
-Dedico mi tiempo a programar, leer y ver películas. 
+Dedico mi tiempo a programar, leer y cocinar. 
 
 Actualmente hago infraestructura en Oracle.
