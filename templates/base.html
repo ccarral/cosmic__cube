@@ -1,11 +1,10 @@
-{% import "macros/macros.html" as macros %}
 <!DOCTYPE html>
-<html>
+<html lang="{{ lang }}">
 {% include "partials/header.html" %}
 <body class="background">
     <div class="content">
         <div class="center-column" style="text-align:center">
-            {{ macros::nav()}}
+            {{<site.navigation lang />}}
         </div>
         {% block main_content %}
             Nada por aquí...

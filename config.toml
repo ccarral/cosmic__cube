@@ -15,15 +15,14 @@ description = "Cosas que solo me interesan a mi"
 
 [languages.en]
 
-[markdown]
-highlight_code = true 
-highlight_theme = "visual-studio-dark"
+[markdown.highlighting]
+error_on_missing_language = false
+theme = "github-dark"
 
 [slugify]
 paths = "off"
 
 [extra]
-twitter = "@0xC4C4"
 default_img = "images/tintan_y_yo.jpg"
 
 [extra.analytics]

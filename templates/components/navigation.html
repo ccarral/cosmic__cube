@@ -1,0 +1,24 @@
+{% component site.navigation(lang: string) %}
+{% set home = get_section(path="_index.md", lang=lang, metadata_only=true) %}
+<div id="nav-container" class="center-column">
+    <a href="{{ home.permalink }}" class="nav-element">{{ home.title }}</a> |
+    {% for path in home.subsections %}
+        {% set subsection = get_section(path=path, metadata_only=true) %}
+        <a href="{{ subsection.permalink }}" class="nav-element">{{ subsection.title }}</a> |
+    {% endfor %}
+    {% for translation in home.translations %}
+        {% if translation.lang != home.lang %}
+        <a href="{{ translation.permalink }}" class="nav-accent">{{ translation.lang }}</a>
+        {% endif %}
+    {% endfor %}
+</div>
+{% endcomponent site.navigation %}
+
+{% component site.back_link(lang: string, ancestors) %}
+{% set parent_path = ancestors | last %}
+{% set parent = get_section(path=parent_path, metadata_only=true) %}
+{% set label = "atrás" if lang == "es" else "back" %}
+<div class="center-column" style="text-align:center">
+    <a class="center-column" href="{{ parent.permalink }}">[{{ label }}]</a>
+</div>
+{% endcomponent site.back_link %}

@@ -2,9 +2,13 @@
 {% block main_content %}
 <article id="post" class="center-column content">
     <h1 class="main-title">{{ page.title }}</h1>
+    {% if page.date %}
     <p id="date">{{ page.date }}</p>
-    {{ page.content | safe }}
-    {{ macros::back() }}
+    {% endif %}
+    <div class="post-body">
+        {{ page.content | safe }}
+    </div>
+    {{<site.back_link lang ancestors={page.ancestors} />}}
 </article>
 <script>
 $( "img" ).wrap( "<div id='post-img-container'></div>" );

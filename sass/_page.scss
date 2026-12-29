@@ -2,6 +2,9 @@
     width: 60vw;
 }
 
+.post-body ol > li::marker {
+    color: #ffa24c;
+}
 
 #post-img-container{
     text-align: center;
@@ -16,6 +19,13 @@
 @media only screen and (max-width: 768px){
     #post {
         width: 90vw;
+    }
+    #post .post-body {
+        font-size: 1.0625em;
+
+        p {
+            font-size: inherit;
+        }
     }
     #post-img-container{
         img{
